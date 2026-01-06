@@ -1,0 +1,38 @@
+[
+  {
+    "pack": "Personal Pack",
+    "userType": "FOR PERSONAL USER",
+    "priceBDT": "৳ 1,375.00",
+    "download": "15 Mbps",
+    "lock": "01 year",
+    "bandWidth": "Unlimited bandwidth",
+    "isPopular": false
+  },
+  {
+    "pack": "Family Pack",
+    "userType": "FOR FAMILY USERS",
+    "priceBDT": "৳ 2,500.00",
+    "download": "50 Mbps",
+    "lock": "01 year",
+    "bandWidth": "Unlimited bandwidth",
+    "isPopular": true
+  },
+  {
+    "pack": "Business Pack",
+    "userType": "FOR BUSINESS USERS",
+    "priceBDT": "৳ 5,000.00",
+    "download": "100 Mbps",
+    "lock": "01 year",
+    "bandWidth": "Unlimited bandwidth",
+    "isPopular": true
+  },
+  {
+    "pack": "Starter Pack",
+    "userType": "FOR PERSONAL USER",
+    "priceBDT": "৳ 800.00",
+    "download": "5 Mbps",
+    "lock": "06 months",
+    "bandWidth": "Limited bandwidth",
+    "isPopular": false
+  }
+]
